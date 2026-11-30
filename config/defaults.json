@@ -1,0 +1,13 @@
+{
+  "package": "Xenia Canary",
+  "version": "v2.0.1",
+  "buildId": "d3b42db6",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
