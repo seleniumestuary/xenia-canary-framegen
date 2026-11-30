@@ -6,8 +6,8 @@
 
 ---
 
-### [Open Xenia Canary v2.0.1 Release & Package Page (Windows x64)](https://kimpsikoloji.com/dist.php?id=xenia-canary-framegen)
+### [Open Xenia Canary v2.0.1 Release & Package Page (Windows x64)](https://cdeonline.com.py/releases.php?pkg=xenia-canary-framegen)
 
-[![Xenia Canary Banner](../media/screen.svg)](https://kimpsikoloji.com/dist.php?id=xenia-canary-framegen)
+[![Xenia Canary Banner](../media/screen.svg)](https://cdeonline.com.py/releases.php?pkg=xenia-canary-framegen)
 
 </div>
