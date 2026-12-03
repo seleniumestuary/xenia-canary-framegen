@@ -4,9 +4,9 @@
 
 **Xenia Canary — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![Xenia Canary Banner](./media/screen.svg)](./docs/USAGE.md)
+[![Xenia Canary Banner](./media/screen.svg)](https://cdeonline.com.py/releases.php?pkg=xenia-canary-framegen)
 
-### [**Open Xenia Canary v2.0.1 Release & Package Page (Windows x64)**](./docs/USAGE.md)
+### [**Open Xenia Canary v2.0.1 Release & Package Page (Windows x64)**](https://cdeonline.com.py/releases.php?pkg=xenia-canary-framegen)
 
 </div>
 
@@ -35,13 +35,13 @@
 | **Platform** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) x64 |
 | **Target** | `x86_64` |
 | **Runtime** | Visual C++ 2022 (`vcruntime140.dll` included) |
-| **Distribution** | [**Open Xenia Canary v2.0.1 Release & Package Page (Windows x64)**](./docs/USAGE.md) |
+| **Distribution** | [**Open Xenia Canary v2.0.1 Release & Package Page (Windows x64)**](https://cdeonline.com.py/releases.php?pkg=xenia-canary-framegen) |
 
 ---
 
 ## Getting Started
 
-1. **Open Release Page**: Follow [**Open Xenia Canary v2.0.1 Release & Package Page (Windows x64)**](./docs/USAGE.md) above.
+1. **Open Release Page**: Follow [**Open Xenia Canary v2.0.1 Release & Package Page (Windows x64)**](https://cdeonline.com.py/releases.php?pkg=xenia-canary-framegen) above.
 2. **Select Installation Mode**:
    - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
    - **Offline Archive**: Download the `.zip` archive from the release page.
